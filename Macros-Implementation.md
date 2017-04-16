@@ -10,9 +10,11 @@ Unfortunately, implementing macros is non-trivial, primarily because of a few fe
 
 - **Non-closed form pattern matching.** The presence of ellipsis-containing macros means that Scheme macros can potentially parse in complex subpatterns any amount of times, and expand parts of those subpatterns arbitrarily. This is best exemplified by this syntax rule in the `(let)` macro definition as given by R7RS:
 
+
      ((let ((name val) ...) body1 body2 ...)
      ((lambda (name ...) body1 body2 ...)
      val ...))
+
 
   - Here, `((name val) ...)` has its one subpattern expanded differently in two different places:
     - `(name ...)`
