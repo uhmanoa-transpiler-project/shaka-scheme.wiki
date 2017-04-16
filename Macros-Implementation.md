@@ -1,6 +1,6 @@
 R7RS, or the Revised^7 Report on the Algorithmic Language Scheme, specifies only one macro system, specifically, the `(syntax-rules)` system in contrast to R6RS's `(syntax-case)` system.
 
-Macros are famous in Scheme to use since they practically allow for creation of a new domain-specific language as a direct feature of scheme. Macros are extremely powerful since they manipulate expressions directly, meaning they are essentially functions that map from expression forms to expression forms. In other words, macros are a construct by which one can directly extend the Scheme language inside of Scheme itself.
+Macros are famous in Scheme to use since they practically allow for creation of a new domain-specific language. Macros are extremely powerful since they manipulate expressions directly, meaning they are essentially functions that map from expression forms to expression forms. In other words, macros are a construct by which one can directly extend the Scheme language inside of Scheme itself.
 
 # Challenges
 
