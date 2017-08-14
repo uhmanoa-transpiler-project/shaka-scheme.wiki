@@ -1,0 +1,1 @@
+https://gcc.gnu.org/ml/libstdc++/1999-q2/msg00179.html
