@@ -4,4 +4,4 @@
 
 [Da Googles](https://google.com/)
 
-![MEOW](https://static.pexels.com/photos/104827/cat-pet-animal-domestic-104827.jpeg)
+![](https://static.pexels.com/photos/104827/cat-pet-animal-domestic-104827.jpeg)
