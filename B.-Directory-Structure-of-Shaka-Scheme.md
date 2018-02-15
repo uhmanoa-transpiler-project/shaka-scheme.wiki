@@ -17,10 +17,6 @@ This directory mirrors the **src/** directory structure
 
 If a **tst** subfolder has any subfolders, it will have stub `CMakeLists.txt` to include them.
 
-	shaka scheme
-	|- CMakeLists.txt						 
-	|
-
 # dep/
 
 Short for *Dependency*
