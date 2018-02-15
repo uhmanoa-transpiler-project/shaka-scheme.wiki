@@ -1,0 +1,23 @@
+# Class Name
+
+## Overview
+
+Class is a great class. It's primary purpose is to do X. It accomplishes this by doing Y.
+
+## Structure
+
+Class contains two variables:
+
+- X, used for storing something.
+- Y, used for storing another thing.
+  - Note that Y will die if X goes out of scope.
+
+## Behavior
+
+- Class is designed to accept other classes, such as Boolean and DataPair, with its many overloaded constructors so that it can hold them within itself as a [tagged union](https://en.wikipedia.org/wiki/Tagged_union).
+  - Class uses placement new to initialize the objects in place. It thus directly stores the memory required to store the object.
+- The class encapsulates type
+
+## Usage Notes
+
+- When using Shaka Scheme, you will be using `create_node` to create `NodePtr`, which alias a type that is a managed pointer (now `std::shared_ptr<Data>` but his will change in the future).
