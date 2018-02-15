@@ -1,5 +1,3 @@
-#Directory Structure of Shaka Scheme
----
 # CMakeLists.txt - CMake configuration file
 
 - Integrated with CLion
