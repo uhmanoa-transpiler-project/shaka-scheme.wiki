@@ -21,3 +21,5 @@ Class contains two variables:
 ## Usage Notes
 
 - When using Shaka Scheme, you will be using `create_node` to create `NodePtr`, which alias a type that is a managed pointer (now `std::shared_ptr<Data>` but his will change in the future).
+
+## Example
