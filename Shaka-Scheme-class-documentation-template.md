@@ -23,3 +23,22 @@ Class contains two variables:
 - When using Shaka Scheme, you will be using `create_node` to create `NodePtr`, which alias a type that is a managed pointer (now `std::shared_ptr<Data>` but his will change in the future).
 
 ## Example
+
+    # Makefile
+    all: example-Integer.cpp
+    	g++ -std=c++11 example-Integer.cpp \
+        -L./cmake-build-debug/bin/ \
+        -lshaka-scheme-0.1 \
+        -I./src/ \
+        -o example-Integer.out
+    
+    
+    run: ./example-Integer.out
+    	./example-Integer.out
+    
+    # You need to make sure that you include
+    # the libshaka-scheme-0.1.dll file within
+    # the same directory where your executable is.
+    # (we're assuming that the current directory
+    # the root of the project).
+
