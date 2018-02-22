@@ -42,3 +42,14 @@ Class contains two variables:
     # (we're assuming that the current directory
     # the root of the project).
 
+With the following source file as `example-Integer.cpp`:
+
+    #include <iostream>
+    #include "shaka_scheme/system/base/Integer.hpp"
+    
+    int main() {
+        std::cout << "Hello world!" << std::endl;
+        shaka::Integer i(1);
+    
+        std::cout << i.get_value() << std::endl;
+    }
