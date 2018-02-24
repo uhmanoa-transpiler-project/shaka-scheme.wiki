@@ -18,7 +18,6 @@ Has the arithmetic operations used for integer, rational, and real numbers `+, -
 	int main() {
 	std::cout<<"Number"<<std::endl;
 	shaka::Number n(-34);
-	shaka::NumberType t(n);
 	std::cout<<n.get()<<std::endl;
-	std::cout<<t.get_type()<<std::endl;
+	std::cout<<n.get_type()<<std::endl;
 	}
