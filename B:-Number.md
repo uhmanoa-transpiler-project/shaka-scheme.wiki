@@ -17,7 +17,7 @@ Has the arithmetic operations used for integer, rational, and real numbers `+, -
 	#include "shaka_scheme/system/base/Rational.hpp"
 	int main() {
 	std::cout<<"Number"<<std::endl;
-	shaka::Number n(-34);
+	shaka::Number n(45);
 	std::cout<<n.get()<<std::endl;
 	std::cout<<n.get_type()<<std::endl;
 	}
