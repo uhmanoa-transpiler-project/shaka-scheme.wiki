@@ -6,7 +6,10 @@ The **Integer** class identifies values as integers and includes the operations 
 ## Structure
 Holds a single `int` with the name `value`.
 
-## Behavior## Example
+## Behavior
+Has the arithmetic operations used for integers `+, -, *, /, %, |`. The |, or operator, is used to produce an integer value from the `/`, divide operator.  Also has the comparison operations `==, >, <, >=, <=, !=`. The code also does not allow the user to set the value of `value`.
+
+## Example
 
 	#include <iostream>
 	#include "shaka_scheme/system/base/Integer.hpp"
@@ -16,5 +19,4 @@ Holds a single `int` with the name `value`.
 	shaka::Integer i(-34);
 	std::cout<<i.get_value()<<std::endl;
 	}
-Has the arithmetic operations used for integers `+, -, *, /, %, |`. The |, or operator, is used to produce an integer value from the `/`, divide operator.  Also has the comparison operations `==, >, <, >=, <=, !=`. The code also does not allow the user to set the value of `value`.
 
