@@ -12,6 +12,8 @@ Has the arithmetic operations used for real numbers `+, -, *, /, %`. Also has th
 
 	#include <iostream>
 	#include "shaka_scheme/system/base/Real.hpp"
+	#include "shaka_scheme/system/base/Rational.hpp"
+	#include "shaka_scheme/system/base/Integer.hpp"
 	int main() {
 	std::cout<<"Real Number"<<std::endl;
 	shaka::Real r(24.5678);
