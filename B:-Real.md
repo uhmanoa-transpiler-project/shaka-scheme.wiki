@@ -1,0 +1,19 @@
+## Overview
+The **Real** class identifies values as real.
+
+## Structure
+Holds a single `double` with the name `value`.
+
+## Behavior
+Has the arithmetic operations used for real numbers `+, -, *, /, %`. Also has the comparison operations `==, >, <, >=, <=, !=`. The code also does not allow the user to set the value of `value`.
+
+## Example
+
+
+	#include <iostream>
+	#include "shaka_scheme/system/base/Real.hpp"
+	int main() {
+	std::cout<<"Real Number"<<std::endl;
+	shaka::Real r(24.5678);
+	std::cout<<r.get_value()<<std::endl;
+	}
