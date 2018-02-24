@@ -7,7 +7,7 @@ The **Number** class identifies values as numbers.
 Holds value of `T` for any number.  Uses the `enum class NumberType` to hold the value of `INTEGER`, `REAL`, or `RATIONAL`.  `type_tag` is used to label `T`.
 
 ## Behavior
-Has the arithmetic operations used for integer, rational, and real numbers `+, -, *, /, %, |`. The |, or operator, is used to produce an integer value from the `/`, divide operator if `T` is an integer.  Also has the comparison operations `==, >, <, >=, <=, !=`. The code also does not allow the user to set the value of `T`.
+Has the arithmetic operations used for integer, rational, and real numbers `+, -, *, /, %, |`. The |, or operator, is used to produce an integer value from the `/`, divide operator if `T` is of type `INTEGER`.  Also has the comparison operations `==, >, <, >=, <=, !=`. The code also does not allow the user to set the value of `T`.
 
 ## Example
 
