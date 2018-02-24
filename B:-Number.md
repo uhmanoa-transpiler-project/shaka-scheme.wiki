@@ -1,7 +1,7 @@
 # Number
 
 ## Overview
-The **Number** class identifies values as numbers.
+The **Number** class identifies values as numbers, includes arithmetic operations for numbers, has comparison operators, and identifies what type of number is being used.
 
 ## Structure
 Holds value of `T` for any number.  Uses the `enum class NumberType` to hold the value of `INTEGER`, `REAL`, or `RATIONAL`.  `type_tag` is used to label `T`.
