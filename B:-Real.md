@@ -1,5 +1,5 @@
 ## Overview
-The **Real** class identifies values as real.
+The **Real** class identifies values as real, which encompasses the **Rational** and **Integer** classes. Includes comparison operators and arithmetic  operations for the real numbers.
 
 ## Structure
 Holds a single `double` with the name `value`.
