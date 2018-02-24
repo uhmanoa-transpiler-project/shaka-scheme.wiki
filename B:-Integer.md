@@ -12,8 +12,9 @@ Has the arithmetic operations used for integers `+, -, *, /, %, |`. The |, or op
 ## Example
 
 	#include <iostream>
-	#include "shaka_scheme/system/base/Integer.hpp"
-	int main() {
+	#include "shaka_scheme/system/base/Real.hpp"
+	#include "shaka_scheme/system/base/Rational.hpp"
+	#include "shaka_scheme/system/base/Integer.hpp"	int main() {
 	std::cout<<"Integer"<<std::endl;
 	shaka::Integer i(-34);
 	std::cout<<i.get_value()<<std::endl;
